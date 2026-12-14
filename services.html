@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Курсы Python, веб-разработки, C# и создания игр для школьников: описания, цены, тарифы и расписание групп.">
+    <title>Курсы и цены — КодТрек</title>
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-row">
+            <a class="logo" href="index.html"><img src="img/logo.svg" alt="КодТрек — школа программирования" width="170" height="44"></a>
+            <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav" id="menu" aria-label="Основное меню">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="services.html" class="is-active" aria-current="page">Курсы и цены</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="section">
+            <div class="container">
+                <h1>Курсы и цены</h1>
+                <p class="lead dark">Выберите направление по возрасту и интересам ребёнка. Первое занятие — бесплатно.</p>
+                <div class="grid grid-4">
+                <article class="card">
+                    <img src="img/card-1.svg" alt="Окно редактора с кодом на Python" loading="lazy">
+                    <div class="card-body">
+                        <span class="tag">10–13 лет</span>
+                        <h3>Python для начинающих</h3>
+                        <p>Пишем первые программы, чат-бота и игру «Угадай число». Без опыта.</p>
+                        <p class="price">от 3 900 ₽ / мес</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="img/card-2.svg" alt="Окно браузера с макетом сайта" loading="lazy">
+                    <div class="card-body">
+                        <span class="tag">12–15 лет</span>
+                        <h3>Веб-разработка</h3>
+                        <p>HTML, CSS и JavaScript: делаем и публикуем свой сайт-портфолио.</p>
+                        <p class="price">от 4 200 ₽ / мес</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="img/card-3.svg" alt="Логотип языка C#" loading="lazy">
+                    <div class="card-body">
+                        <span class="tag">13–17 лет</span>
+                        <h3>C# и основы ООП</h3>
+                        <p>Консольные приложения, классы и объекты, подготовка к олимпиадам.</p>
+                        <p class="price">от 4 500 ₽ / мес</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="img/card-4.svg" alt="Геймпад" loading="lazy">
+                    <div class="card-body">
+                        <span class="tag">11–14 лет</span>
+                        <h3>Создание игр</h3>
+                        <p>Делаем 2D-игру: персонаж, уровни, звук и публикация друзьям.</p>
+                        <p class="price">от 4 000 ₽ / мес</p>
+                    </div>
+                </article>
+                </div>
+            </div>
+        </section>
+        <section class="section section-alt">
+            <div class="container">
+                <h2>Тарифы</h2>
+                <div class="table-wrap">
+                    <table>
+                        <caption>Стоимость обучения в месяц</caption>
+                        <thead><tr><th>Тариф</th><th>Занятий в месяц</th><th>Формат</th><th>Цена</th></tr></thead>
+                        <tbody>
+                            <tr><td>Стартовый</td><td>4</td><td>Группа, 1 раз в неделю</td><td>3 900 ₽</td></tr>
+                            <tr><td>Стандарт</td><td>8</td><td>Группа, 2 раза в неделю</td><td>6 500 ₽</td></tr>
+                            <tr><td>Индивидуальный</td><td>8</td><td>Преподаватель один на один</td><td>12 000 ₽</td></tr>
+                            <tr><td>Онлайн</td><td>8</td><td>Группа по видеосвязи</td><td>5 400 ₽</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <h2>Расписание групп</h2>
+                <div class="table-wrap">
+                    <table>
+                        <caption>Ближайшие группы набора</caption>
+                        <thead><tr><th>Курс</th><th>Дни</th><th>Время</th><th>Старт</th></tr></thead>
+                        <tbody>
+                            <tr><td>Python для начинающих</td><td>Пн, Ср</td><td>16:00–17:30</td><td>11 января</td></tr>
+                            <tr><td>Веб-разработка</td><td>Вт, Чт</td><td>17:00–18:30</td><td>12 января</td></tr>
+                            <tr><td>C# и основы ООП</td><td>Пн, Чт</td><td>18:00–19:30</td><td>14 января</td></tr>
+                            <tr><td>Создание игр</td><td>Сб, Вс</td><td>11:00–12:30</td><td>16 января</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-row">
+            <p>&copy; 2026 Школа программирования «КодТрек». Учебный проект.</p>
+            <p><a href="tel:+79897164463">+7 (989) 716-44-63</a> · <a href="mailto:hello@codetrack.example">hello@codetrack.example</a></p>
+        </div>
+    </footer>
+</body>
+</html>
